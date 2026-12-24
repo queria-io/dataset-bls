@@ -1,0 +1,16 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 注記の一覧
+description: |-
+  値に付く注記の意味です。1 行が 1 調査の 1 つの注記です。
+primary_key: [survey_code, footnote_code]
+sources: [bls]
+columns:
+  - name: survey_code
+    title: 調査コード
+    description: surveys の survey_code と同じ。系列 ID の頭の 2 文字を小文字にしたもの
+    dimension: categorical
+  - name: footnote_code
+    title: 注記コード
+    description: 同じコードでも、調査が違えば意味が違う
+  - name: description
+    title: 注記の内容（英語）

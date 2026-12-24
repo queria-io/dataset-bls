@@ -1,0 +1,37 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 系列の値
+description: |-
+  系列ごとの値です。1 行が 1 系列の 1 時期です。
+
+  - 月の系列に、年平均や半期平均の行も入っていることがあります。frequency で 1 つに絞ってから使ってください
+  - 単位は series の題名か、series_dimensions の data_type・tdat・ratelevel などを見てください
+  - 値は後から改定されます。この表は最新の公表の値だけを持ちます
+  - 2025 年 10 月は、政府機関の閉鎖で調査が行われず、値が空の系列があります
+primary_key: [series_id, frequency, period_start]
+sources: [bls]
+columns:
+  - name: survey_code
+    title: 調査コード
+    description: surveys の survey_code と同じ。系列 ID の頭の 2 文字を小文字にしたもの
+    dimension: categorical
+  - name: series_id
+    title: 系列 ID
+    description: series の series_id と同じ
+    dimension: categorical
+  - name: frequency
+    title: 周期
+    description: monthly は月、quarterly は四半期、semiannual は半期、annual は年（月や四半期の系列では年平均）
+    dimension: categorical
+  - name: period_start
+    title: 時期の初日
+    description: 2026 年第 3 四半期なら 2026-07-01
+  - name: value
+    title: 値
+    description: 公表されていなければ空
+  - name: footnote_codes
+    title: 注記コード
+    description: footnotes の footnote_code と同じ。複数あればコンマ区切り。P は多くの調査で速報値
+    dimension: categorical
+  - name: source_url
+    title: 出典 URL
+    description: BLS の系列のページ
