@@ -1,0 +1,15 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 調査の一覧
+description: |-
+  収録している BLS の調査です。1 行が 1 調査です。
+primary_key: [survey_code]
+sources: [bls]
+columns:
+  - name: survey_code
+    title: 調査コード
+    description: 例は cu（消費者物価）、ce（全国の雇用・賃金）、ln（失業率など）
+  - name: title
+    title: 調査名（英語）
+  - name: source_url
+    title: 出典 URL
+    description: BLS が配布する一括ファイルの場所

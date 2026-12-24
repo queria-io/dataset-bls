@@ -1,0 +1,29 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: 系列の一覧
+description: |-
+  調査に入っている系列です。1 行が 1 系列です。地域や業種などの分類で探すときは series_dimensions を使ってください。
+primary_key: [series_id]
+sources: [bls]
+columns:
+  - name: survey_code
+    title: 調査コード
+    description: surveys の survey_code と同じ。系列 ID の頭の 2 文字を小文字にしたもの
+    dimension: categorical
+  - name: series_id
+    title: 系列 ID
+    description: BLS の系列 ID。例は CUUR0000SA0（消費者物価指数の総合）、LNS14000000（失業率）、CES0000000001（非農業部門の雇用者数）
+  - name: title
+    title: 題名（英語）
+    description: sm と jt は BLS の題名がないので、分類の名前を並べたもの
+  - name: is_seasonally_adjusted
+    title: 季節調整済みか
+  - name: base_period
+    title: 指数の基準の時期
+    description: 調査ごとに書き方が違う。1982-84=100 のような書き方と、198200（1982 年平均が 100）、200911（2009 年 11 月が 100）のような書き方がある。指数でない系列や基準が書かれていない調査では空
+  - name: begin_year
+    title: 最初の年
+  - name: end_year
+    title: 最後の年
+  - name: source_url
+    title: 出典 URL
+    description: BLS の系列のページ
