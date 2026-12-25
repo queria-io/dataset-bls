@@ -24,6 +24,7 @@ topics:
   - 求人
   - 労働生産性
 language: ja
+spatial_coverage: [US]
 
 licenses:
   - id: us-public-domain
