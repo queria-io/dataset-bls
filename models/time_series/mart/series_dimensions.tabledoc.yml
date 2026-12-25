@@ -1,29 +1,56 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 系列の分類
-description: |-
-  系列ごとの地域・品目・業種・職業・年齢などの分類です。1 行が 1 系列の 1 つの分類です。分類の種類は調査ごとに違います。その系列に関係のない分類（BLS が N/A とするもの）は入れていません。
+title:
+  ja: 系列の分類
+  en: Series classifications
+description:
+  ja: |-
+    系列ごとの地域・品目・業種・職業・年齢などの分類です。1 行が 1 系列の 1 つの分類です。分類の種類は調査ごとに違います。その系列に関係のない分類（BLS が N/A とするもの）は入れていません。
+  en: |-
+    Classifications of each series, such as area, item, industry, occupation, and age. One row is one classification of one series. The types of classification differ by survey. Classifications that do not apply to a series (those BLS marks as N/A) are not included.
 primary_key: [series_id, dimension]
 sources: [bls]
 columns:
   - name: survey_code
-    title: 調査コード
-    description: surveys の survey_code と同じ。系列 ID の頭の 2 文字を小文字にしたもの
+    title:
+      ja: 調査コード
+      en: Survey code
+    description:
+      ja: surveys の survey_code と同じ。系列 ID の頭の 2 文字を小文字にしたもの
+      en: Same as survey_code in surveys. The first 2 characters of the series ID in lowercase
     dimension: categorical
   - name: series_id
-    title: 系列 ID
-    description: series の series_id と同じ
+    title:
+      ja: 系列 ID
+      en: Series ID
+    description:
+      ja: series の series_id と同じ
+      en: Same as series_id in series
     dimension: categorical
   - name: dimension
-    title: 分類の種類
-    description: BLS の列の名前。area は地域、item は品目、industry は業種、state は州、measure は指標、data_type と lfst と dataelement は何の数値か、sexs は性別、ages は年齢、race は人種、orig は出身
+    title:
+      ja: 分類の種類
+      en: Classification type
+    description:
+      ja: BLS の列の名前。area は地域、item は品目、industry は業種、state は州、measure は指標、data_type と lfst と dataelement は何の数値か、sexs は性別、ages は年齢、race は人種、orig は出身
+      en: Column name used by BLS. area is area, item is item, industry is industry, state is state, measure is measure, data_type, lfst, and dataelement are the kind of figure, sexs is sex, ages is age, race is race, and orig is origin
     dimension: categorical
   - name: position
-    title: 分類の順番
-    description: BLS のファイルでの列の位置
+    title:
+      ja: 分類の順番
+      en: Classification order
+    description:
+      ja: BLS のファイルでの列の位置
+      en: Position of the column in the BLS file
   - name: code
-    title: 分類のコード
-    description: 同じコードでも、調査が違えば別のものを指すことがある
+    title:
+      ja: 分類のコード
+      en: Classification code
+    description:
+      ja: 同じコードでも、調査が違えば別のものを指すことがある
+      en: The same code can refer to different things in different surveys
     dimension: categorical
   - name: name
-    title: 分類の名前（英語）
+    title:
+      ja: 分類の名前（英語）
+      en: Classification name (English)
     dimension: categorical

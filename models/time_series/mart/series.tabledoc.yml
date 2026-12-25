@@ -1,29 +1,60 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 系列の一覧
-description: |-
-  調査に入っている系列です。1 行が 1 系列です。地域や業種などの分類で探すときは series_dimensions を使ってください。
+title:
+  ja: 系列の一覧
+  en: List of series
+description:
+  ja: |-
+    調査に入っている系列です。1 行が 1 系列です。地域や業種などの分類で探すときは series_dimensions を使ってください。
+  en: |-
+    The series in the surveys. One row is one series. To search by classifications such as area or industry, use series_dimensions.
 primary_key: [series_id]
 sources: [bls]
 columns:
   - name: survey_code
-    title: 調査コード
-    description: surveys の survey_code と同じ。系列 ID の頭の 2 文字を小文字にしたもの
+    title:
+      ja: 調査コード
+      en: Survey code
+    description:
+      ja: surveys の survey_code と同じ。系列 ID の頭の 2 文字を小文字にしたもの
+      en: Same as survey_code in surveys. The first 2 characters of the series ID in lowercase
     dimension: categorical
   - name: series_id
-    title: 系列 ID
-    description: BLS の系列 ID。例は CUUR0000SA0（消費者物価指数の総合）、LNS14000000（失業率）、CES0000000001（非農業部門の雇用者数）
+    title:
+      ja: 系列 ID
+      en: Series ID
+    description:
+      ja: BLS の系列 ID。例は CUUR0000SA0（消費者物価指数の総合）、LNS14000000（失業率）、CES0000000001（非農業部門の雇用者数）
+      en: BLS series ID. Examples are CUUR0000SA0 (Consumer Price Index, all items), LNS14000000 (unemployment rate), and CES0000000001 (total nonfarm employment)
   - name: title
-    title: 題名（英語）
-    description: sm と jt は BLS の題名がないので、分類の名前を並べたもの
+    title:
+      ja: 題名（英語）
+      en: Title (English)
+    description:
+      ja: sm と jt は BLS の題名がないので、分類の名前を並べたもの
+      en: sm and jt have no titles from BLS, so this is a list of the classification names
   - name: is_seasonally_adjusted
-    title: 季節調整済みか
+    title:
+      ja: 季節調整済みか
+      en: Seasonally adjusted
   - name: base_period
-    title: 指数の基準の時期
-    description: 調査ごとに書き方が違う。1982-84=100 のような書き方と、198200（1982 年平均が 100）、200911（2009 年 11 月が 100）のような書き方がある。指数でない系列や基準が書かれていない調査では空
+    title:
+      ja: 指数の基準の時期
+      en: Index base period
+    description:
+      ja: 調査ごとに書き方が違う。1982-84=100 のような書き方と、198200（1982 年平均が 100）、200911（2009 年 11 月が 100）のような書き方がある。指数でない系列や基準が書かれていない調査では空
+      en: The notation differs by survey. Some are written like 1982-84=100, and others like 198200 (the 1982 average is 100) or 200911 (November 2009 is 100). Empty for series that are not indexes and for surveys that do not state a base
   - name: begin_year
-    title: 最初の年
+    title:
+      ja: 最初の年
+      en: First year
   - name: end_year
-    title: 最後の年
+    title:
+      ja: 最後の年
+      en: Last year
   - name: source_url
-    title: 出典 URL
-    description: BLS の系列のページ
+    title:
+      ja: 出典 URL
+      en: Source URL
+    description:
+      ja: BLS の系列のページ
+      en: BLS page for the series
