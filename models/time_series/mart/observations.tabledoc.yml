@@ -1,37 +1,75 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 系列の値
-description: |-
-  系列ごとの値です。1 行が 1 系列の 1 時期です。
+title:
+  ja: 系列の値
+  en: Series values
+description:
+  ja: |-
+    系列ごとの値です。1 行が 1 系列の 1 時期です。
 
-  - 月の系列に、年平均や半期平均の行も入っていることがあります。frequency で 1 つに絞ってから使ってください
-  - 単位は series の題名か、series_dimensions の data_type・tdat・ratelevel などを見てください
-  - 値は後から改定されます。この表は最新の公表の値だけを持ちます
-  - 2025 年 10 月は、政府機関の閉鎖で調査が行われず、値が空の系列があります
+    - 月の系列に、年平均や半期平均の行も入っていることがあります。frequency で 1 つに絞ってから使ってください
+    - 単位は series の題名か、series_dimensions の data_type・tdat・ratelevel などを見てください
+    - 値は後から改定されます。この表は最新の公表の値だけを持ちます
+    - 2025 年 10 月は、政府機関の閉鎖で調査が行われず、値が空の系列があります
+  en: |-
+    Values of each series. One row is one period of one series.
+
+    - Monthly series can also contain rows for annual averages or semiannual averages. Narrow to one value of frequency before use
+    - For units, see the title in series, or data_type, tdat, ratelevel, and others in series_dimensions
+    - Values are revised later. This table holds only the latest published values
+    - For October 2025, some series have empty values because surveys were not conducted during the government shutdown
 primary_key: [series_id, frequency, period_start]
 sources: [bls]
 columns:
   - name: survey_code
-    title: 調査コード
-    description: surveys の survey_code と同じ。系列 ID の頭の 2 文字を小文字にしたもの
+    title:
+      ja: 調査コード
+      en: Survey code
+    description:
+      ja: surveys の survey_code と同じ。系列 ID の頭の 2 文字を小文字にしたもの
+      en: Same as survey_code in surveys. The first 2 characters of the series ID in lowercase
     dimension: categorical
   - name: series_id
-    title: 系列 ID
-    description: series の series_id と同じ
+    title:
+      ja: 系列 ID
+      en: Series ID
+    description:
+      ja: series の series_id と同じ
+      en: Same as series_id in series
     dimension: categorical
   - name: frequency
-    title: 周期
-    description: monthly は月、quarterly は四半期、semiannual は半期、annual は年（月や四半期の系列では年平均）
+    title:
+      ja: 周期
+      en: Frequency
+    description:
+      ja: monthly は月、quarterly は四半期、semiannual は半期、annual は年（月や四半期の系列では年平均）
+      en: monthly is month, quarterly is quarter, semiannual is half year, and annual is year (the annual average for monthly and quarterly series)
     dimension: categorical
   - name: period_start
-    title: 時期の初日
-    description: 2026 年第 3 四半期なら 2026-07-01
+    title:
+      ja: 時期の初日
+      en: First day of the period
+    description:
+      ja: 2026 年第 3 四半期なら 2026-07-01
+      en: 2026-07-01 for the third quarter of 2026
   - name: value
-    title: 値
-    description: 公表されていなければ空
+    title:
+      ja: 値
+      en: Value
+    description:
+      ja: 公表されていなければ空
+      en: Empty if not published
   - name: footnote_codes
-    title: 注記コード
-    description: footnotes の footnote_code と同じ。複数あればコンマ区切り。P は多くの調査で速報値
+    title:
+      ja: 注記コード
+      en: Footnote codes
+    description:
+      ja: footnotes の footnote_code と同じ。複数あればコンマ区切り。P は多くの調査で速報値
+      en: Same as footnote_code in footnotes. Comma-separated if there are several. P means preliminary in many surveys
     dimension: categorical
   - name: source_url
-    title: 出典 URL
-    description: BLS の系列のページ
+    title:
+      ja: 出典 URL
+      en: Source URL
+    description:
+      ja: BLS の系列のページ
+      en: BLS page for the series

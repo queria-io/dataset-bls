@@ -1,10 +1,17 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: bls
-title: 米国労働統計局（BLS）の物価・雇用統計
-description: |-
-  米国労働省の労働統計局（BLS）が公表する物価・雇用・賃金の時系列統計です。消費者物価、生産者物価、輸出入物価、雇用者数、失業率、賃金、求人・離職、労働生産性など 14 調査の約 18 万系列を持ちます。州・都市圏・郡・市ごとの値も入っています。
+title:
+  ja: 米国労働統計局（BLS）の物価・雇用統計
+  en: Price and employment statistics from the U.S. Bureau of Labor Statistics (BLS)
+description:
+  ja: |-
+    米国労働省の労働統計局（BLS）が公表する物価・雇用・賃金の時系列統計です。消費者物価、生産者物価、輸出入物価、雇用者数、失業率、賃金、求人・離職、労働生産性など 14 調査の約 18 万系列を持ちます。州・都市圏・郡・市ごとの値も入っています。
 
-  出典は BLS です。値は BLS が公表した数値のままで、Queria が調査ごとに違うファイルの形を 1 つにそろえています。
+    出典は BLS です。値は BLS が公表した数値のままで、Queria が調査ごとに違うファイルの形を 1 つにそろえています。
+  en: |-
+    Time series statistics on prices, employment, and wages published by the Bureau of Labor Statistics (BLS) of the U.S. Department of Labor. The dataset has about 180,000 series from 14 surveys, including consumer prices, producer prices, import and export prices, the number of employees, the unemployment rate, wages, job openings and labor turnover, and labor productivity. It also includes values by state, metropolitan area, county, and city.
+
+    The source is BLS. The values are the figures published by BLS, unchanged. Queria has unified the file layouts, which differ by survey, into one.
 topics:
   - 米国
   - アメリカ
@@ -40,4 +47,6 @@ contributors:
 update_frequency: weekly
 schemas:
   - name: time_series
-    title: 時系列
+    title:
+      ja: 時系列
+      en: Time series

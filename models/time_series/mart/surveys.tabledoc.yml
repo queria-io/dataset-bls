@@ -1,15 +1,30 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 調査の一覧
-description: |-
-  収録している BLS の調査です。1 行が 1 調査です。
+title:
+  ja: 調査の一覧
+  en: List of surveys
+description:
+  ja: |-
+    収録している BLS の調査です。1 行が 1 調査です。
+  en: |-
+    The BLS surveys included in this dataset. One row is one survey.
 primary_key: [survey_code]
 sources: [bls]
 columns:
   - name: survey_code
-    title: 調査コード
-    description: 例は cu（消費者物価）、ce（全国の雇用・賃金）、ln（失業率など）
+    title:
+      ja: 調査コード
+      en: Survey code
+    description:
+      ja: 例は cu（消費者物価）、ce（全国の雇用・賃金）、ln（失業率など）
+      en: Examples are cu (Consumer Price Index), ce (national employment and earnings), and ln (unemployment rate and others)
   - name: title
-    title: 調査名（英語）
+    title:
+      ja: 調査名（英語）
+      en: Survey name (English)
   - name: source_url
-    title: 出典 URL
-    description: BLS が配布する一括ファイルの場所
+    title:
+      ja: 出典 URL
+      en: Source URL
+    description:
+      ja: BLS が配布する一括ファイルの場所
+      en: Location of the bulk files that BLS distributes
