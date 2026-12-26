@@ -6,14 +6,14 @@ description:
   ja: |-
     系列ごとの値です。1 行が 1 系列の 1 時期です。
 
-    - 月の系列に、年平均や半期平均の行も入っていることがあります。frequency で 1 つに絞ってから使ってください
+    - 月の系列に、年平均や半期平均の行も入っていることがあります。frequency で 1 つに絞ってから使ってください。求人・離職の調査（jt）の採用と離職の人数は、年の値が平均ではなく 12 か月の合計です
     - 単位は series の題名か、series_dimensions の data_type・tdat・ratelevel などを見てください
     - 値は後から改定されます。この表は最新の公表の値だけを持ちます
     - 2025 年 10 月は、政府機関の閉鎖で調査が行われず、値が空の系列があります
   en: |-
     Values of each series. One row is one period of one series.
 
-    - Monthly series can also contain rows for annual averages or semiannual averages. Narrow to one value of frequency before use
+    - Monthly series can also contain rows for annual averages or semiannual averages. Narrow to one value of frequency before use. For hires and separations levels in the job openings and labor turnover survey (jt), annual values are totals of the 12 months, not averages
     - For units, see the title in series, or data_type, tdat, ratelevel, and others in series_dimensions
     - Values are revised later. This table holds only the latest published values
     - For October 2025, some series have empty values because surveys were not conducted during the government shutdown
@@ -41,8 +41,8 @@ columns:
       ja: 周期
       en: Frequency
     description:
-      ja: monthly は月、quarterly は四半期、semiannual は半期、annual は年（月や四半期の系列では年平均）
-      en: monthly is month, quarterly is quarter, semiannual is half year, and annual is year (the annual average for monthly and quarterly series)
+      ja: monthly は月、quarterly は四半期、semiannual は半期、annual は年（月や四半期の系列では年平均。jt の採用と離職の人数は 12 か月の合計）
+      en: monthly is month, quarterly is quarter, semiannual is half year, and annual is year (the annual average for monthly and quarterly series; the total of 12 months for hires and separations levels in jt)
     dimension: categorical
   - name: period_start
     title:
