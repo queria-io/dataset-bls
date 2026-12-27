@@ -81,3 +81,7 @@ WHERE survey_code = 'ce' AND title ILIKE '%average hourly earnings%total private
 | `CES0000000001` | 非農業部門の雇用者数（千人、季節調整済み） |
 | `CES0500000003` | 民間部門の平均時給（ドル、季節調整済み） |
 | `JTS000000000000000JOL` | 求人数（千件、季節調整済み） |
+
+## ライセンス
+
+このリポジトリのコードのライセンスは [MIT](LICENSE.md) です。データには適用されません。データの利用条件は、出典の説明を確認してください。
