@@ -13,16 +13,27 @@ description:
 
     The source is BLS. The values are the figures published by BLS, unchanged. Queria has unified the file layouts, which differ by survey, into one.
 topics:
-  - 米国
-  - アメリカ
-  - BLS
-  - 消費者物価指数
-  - 生産者物価指数
-  - 雇用統計
-  - 失業率
-  - 賃金
-  - 求人
-  - 労働生産性
+  ja:
+    - 米国
+    - アメリカ
+    - BLS
+    - 消費者物価指数
+    - 生産者物価指数
+    - 雇用統計
+    - 失業率
+    - 賃金
+    - 求人
+    - 労働生産性
+  en:
+    - United States
+    - BLS
+    - consumer price index
+    - producer price index
+    - employment statistics
+    - unemployment rate
+    - wages
+    - job openings
+    - labor productivity
 language: ja
 spatial_coverage: [US]
 
