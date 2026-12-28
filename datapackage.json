@@ -1,0 +1,75 @@
+{
+  "name": "bls",
+  "title": {
+    "ja": "米国労働統計局（BLS）の物価・雇用統計",
+    "en": "Price and employment statistics from the U.S. Bureau of Labor Statistics (BLS)"
+  },
+  "description": {
+    "ja": "米国労働省の労働統計局（BLS）が公表する物価・雇用・賃金の時系列統計です。消費者物価、生産者物価、輸出入物価、雇用者数、失業率、賃金、求人・離職、労働生産性など 14 調査の約 18 万系列を持ちます。州・都市圏・郡・市ごとの値も入っています。\n\n出典は BLS です。値は BLS が公表した数値のままで、Queria が調査ごとに違うファイルの形を 1 つにそろえています。",
+    "en": "Time series statistics on prices, employment, and wages published by the Bureau of Labor Statistics (BLS) of the U.S. Department of Labor. The dataset has about 180,000 series from 14 surveys, including consumer prices, producer prices, import and export prices, the number of employees, the unemployment rate, wages, job openings and labor turnover, and labor productivity. It also includes values by state, metropolitan area, county, and city.\n\nThe source is BLS. The values are the figures published by BLS, unchanged. Queria has unified the file layouts, which differ by survey, into one."
+  },
+  "topics": {
+    "ja": [
+      "米国",
+      "アメリカ",
+      "BLS",
+      "消費者物価指数",
+      "生産者物価指数",
+      "雇用統計",
+      "失業率",
+      "賃金",
+      "求人",
+      "労働生産性"
+    ],
+    "en": [
+      "United States",
+      "BLS",
+      "consumer price index",
+      "producer price index",
+      "employment statistics",
+      "unemployment rate",
+      "wages",
+      "job openings",
+      "labor productivity"
+    ]
+  },
+  "language": "ja",
+  "spatial_coverage": [
+    "US"
+  ],
+  "licenses": [
+    {
+      "id": "us-public-domain",
+      "title": "U.S. Public Domain",
+      "url": "https://www.bls.gov/opub/copyright-information.htm",
+      "commercial_use": true,
+      "share_alike": false,
+      "attribution_required": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "bls",
+      "title": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/"
+    }
+  ],
+  "contributors": [
+    {
+      "id": "bls",
+      "title": "U.S. Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/",
+      "roles": [
+        "rightsHolder"
+      ]
+    }
+  ],
+  "update_frequency": "weekly",
+  "$schema": "https://fdl.queria.io/schemas/dataset/v1.json",
+  "fdl:id": "01a2b1c2-d156-7724-9475-082cbd8a2010",
+  "repository": "https://github.com/queria-io/dataset-bls",
+  "fdl:dbt": {
+    "manifest": "target/manifest.json",
+    "sql": true
+  }
+}
